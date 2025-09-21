@@ -1,0 +1,145 @@
+full_title: RSDHA&#58; Redefining Scalability for Diversely Heterogeneous Architectures
+short_title: RSDHA 2022
+email: belviranli@mines.edu 
+description: > # this means to ignore newlines until "baseurl:"
+location: Dallas, TX, 2022 <br> (Collocated with SC'22)
+date: November 14, 2022
+# logo_path: ./assets/images/rsdha.png
+slideshow:
+  - id: 0
+    image_path: ./assets/images/sc22_logo.png
+    description: sc22
+    # photographer_name: Mike Boening
+    # photographer_link: https://www.flickr.com/photos/memoriesbymike/
+    active: True
+  - id: 1
+    image_path: ./assets/images/slideshow/ex_function.jpg
+    description: Dallas
+    # photographer_name: Bryan Nabong
+    # photographer_link: https://www.flickr.com/photos/bongarang/
+  - id: 2
+    image_path: ./assets/images/slideshow/convention_center.jpg
+    description: Convention Center
+    # photographer_name: David Sawyer
+    # photographer_link: https://www.flickr.com/photos/18702768@N04/
+navbar:
+  - id: 0
+    label: Home
+    path: /
+    visible: True
+  - id: 1
+    label: Organization
+    path: /organization.html
+    visible: True
+  - id: 2
+    label: Call for Papers
+    path: /cfp.html
+    visible: True
+  - id: 3
+    label: Submission
+    path: /submission.html
+    visible: True
+  - id: 4
+    label: Program
+    path: /program.html
+    visible: True
+  # - id: 5
+  #   label: Venue
+  #   path: /venue.html
+  #   visible: True
+  - id: 5
+    label: Registration
+    path: /registration.html
+    visible: True
+deadlines:
+  - date: 2022-6-13
+    timezone: AOE
+    text: Initial dissemination of call for papers
+    pass_due: False
+  - date: 2022-8-22
+    timezone: AOE
+    text: Paper submissions deadline
+    pass_due: False
+  - date: 2022-9-9
+    text: Notification of Acceptance
+    pass_due: False
+  - date: 2022-9-28
+    text: Camera-ready Papers
+    pass_due: False
+  - date: 2022-11-14
+    text: Workshop
+    pass_due: False
+news:
+  - date: 2022-5-18
+    text: Website online
+# sponsors:
+#   - name: ACM
+#     logo_path: ./assets/images/sponsors/acm-logo.png
+#   - name: IEEE
+#     logo_path: ./assets/images/sponsors/ieee-logo.gif
+# social_media:
+#   facebook_link: https://www.facebook.com/hotwebseries/
+#   twitter_link:
+program_chair:
+  - name: Mehmet E. Belviranli
+    org: Colorado School of Mines
+    homepage: http://mehmet.belviranli.com/
+  - name: Seyong Lee
+    org: Oak Ridge National Laboratory
+    homepage: https://ft.ornl.gov/~lees2/
+pc_chair:
+  - name: Jedidiah McClurg
+    org: Colorado State University
+    homepage: https://jrmcclurg.com/
+keynote_speakers:
+  - name: Maya Gokhale
+    org: Lawrence Berkeley National Laboratory
+  - name: Xipeng Shen
+    org: NC State University
+steering_committees:
+  - name: Taisuke Boku
+    org: Univeristy of Tsukuba
+  - name: Rohit Zambre
+    org:  NVIDIA
+  - name: Jose Diaz
+    org: Argonne National Laboratory
+  - name: Yufei Ding
+    org: University of California, Santa Barbara
+  - name: Gokcen Kestor
+    org: Pacific Northwest National Laboratory
+  - name: Jaejin Lee
+    org: Seoul National University
+technical_program_committees:
+  - name: Ali Akoglu
+    org: University of Arizona
+  - name: Vito Giovanni Castellana
+    org: Pacific Northwest National Laboratory 
+  - name: Chou Chih-hsun
+    org: Xilinx
+  - name: Kei Davis
+    org: Los Alamos National Laboratory
+  - name: Jungwon Kim
+    org: NVIDIA
+  - name: Martin Kong
+    org: University of Oklahoma
+  - name: Selcuk Kose
+    org: University of Rochester
+  - name: Sriram Krishnamoorthy
+    org: Pacific Northwest National Laboratory 
+  - name: Jaejin Lee
+    org: Seoul National University
+  - name: Pak Markthub
+    org: NVIDIA
+  - name: Eun Jung Park
+    org: Los Alamos National Laboratory
+  - name: Ivy Peng
+    org: Lawrence Livermore National Laboratory
+  - name: Amit Sabne
+    org: Google
+  - name: Devesh Tiwari
+    org: Northeastern University
+  - name: Daniel Wong
+    org: University of California, Riverside 
+  - name: Bo Wu
+    org: Colorado School of Mines
+    
